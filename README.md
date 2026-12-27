@@ -1,3 +1,5 @@
+This site is no longer maintained. If you would like to view my full portfolio visit [derek-jones.me](https://derek-jones.me)
+
 # ABOUT
 This site is intended to display examples of my skills for working with 
 python and large, complex datasets. It also serves as exercises in complex problem solving. This is primarily through problems I've solved using LeetCode and StrataScratch; although I've also developed a codebase for processing stock [market data](https://github.com/jdejones/market_data/blob/main/README.md). You may need to create a github account, if you don't have one, to view the code. To avoid a wall of text I've placed links to the problem solutions I've completed at the bottom of this page. As the purpose of these solutions is to exercise problem solving I don't use A.I. to solve the leetcode and stratascratch problems. My codebase is mostly my code combined with some code prompted from A.I. If you're unfamiliar with what LeetCode and StrataScratch are the following paragraph is an explanation.
